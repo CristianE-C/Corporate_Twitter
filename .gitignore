@@ -1,1 +1,4 @@
 .idea
+.junie/
+__pycache__/
+app/media/
